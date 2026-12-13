@@ -1,0 +1,27 @@
+{
+  "glue_tables_in_gold": [
+    "bunker_foods",
+    "cheapest_per_nutrient",
+    "price_vs_nutriscore"
+  ],
+  "v_bunker_top10": {
+    "created_as": "saved query",
+    "rows": 10,
+    "sql": "SELECT product_name, brand_owner, package_g, median_price_usd,\n               round(kcal_per_dollar, 0) AS kcal_per_dollar,\n               round(protein_g_per_dollar, 1) AS protein_g_per_dollar\n        FROM bunker_foods WHERE package_verified\n        ORDER BY kcal_per_dollar DESC LIMIT 10"
+  },
+  "v_price_by_nutriscore": {
+    "created_as": "saved query",
+    "rows": 5,
+    "sql": "SELECT nutriscore_grade, count(*) AS products,\n               round(median(price_per_100g_usd), 2) AS median_price_per_100g,\n               round(avg(price_per_100g_usd), 2) AS avg_price_per_100g\n        FROM price_vs_nutriscore GROUP BY nutriscore_grade ORDER BY nutriscore_grade"
+  },
+  "v_price_by_category_and_grade": {
+    "created_as": "saved query",
+    "rows": 215,
+    "sql": "SELECT fdc_category, nutriscore_grade, count(*) AS products,\n               round(median(price_per_100g_usd), 2) AS median_price_per_100g\n        FROM price_vs_nutriscore GROUP BY fdc_category, nutriscore_grade\n        HAVING count(*) >= 5 ORDER BY fdc_category, nutriscore_grade"
+  },
+  "v_cheapest_per_nutrient": {
+    "created_as": "saved query",
+    "rows": 7,
+    "sql": "SELECT nutrient, daily_value, product_name,\n               round(grams_needed, 0) AS grams_needed, round(cost_usd, 2) AS cost_usd\n        FROM cheapest_per_nutrient ORDER BY nutrient"
+  }
+}

@@ -1,0 +1,216 @@
+fdc_category,nutriscore_grade,products,median_price_per_100g
+All Noodles,e,9,1.33
+"Bacon, Sausages & Ribs",e,6,2.41
+Baking Additives & Extracts,e,6,1.17
+Baking Decorations & Dessert Toppings,d,13,2.83
+Baking Decorations & Dessert Toppings,e,32,2.8
+Baking/Cooking Mixes/Supplies,e,18,1.01
+Biscuits/Cookies,c,6,1.98
+Biscuits/Cookies,d,36,1.48
+Biscuits/Cookies,e,58,2.27
+Breads & Buns,a,22,1.14
+Breads & Buns,b,14,1.18
+Breads & Buns,c,30,1.0
+Breads & Buns,d,21,1.17
+Butter & Spread,e,14,1.7
+Butter/Butter Substitutes,d,7,1.41
+"Cakes, Cupcakes, Snack Cakes",e,9,1.17
+Candy,d,18,1.54
+Candy,e,79,1.91
+Canned & Bottled Beans,a,14,0.57
+Canned & Bottled Beans,b,9,0.52
+Canned Fruit,a,7,0.82
+Canned Fruit,c,6,0.88
+Canned Meat,e,7,1.47
+Canned Seafood,a,7,3.28
+Canned Seafood,c,5,3.24
+Canned Soup,a,15,1.11
+Canned Soup,b,21,1.09
+Canned Soup,c,6,1.1
+Canned Tuna,a,11,2.69
+Canned Vegetables,a,14,0.63
+Cereal,a,41,0.97
+Cereal,b,5,0.95
+Cereal,c,31,1.32
+Cereal,d,36,1.35
+Cereal,e,25,1.25
+Cheese,c,13,1.96
+Cheese,d,64,1.97
+Cheese,e,28,1.76
+Chili & Stew,c,6,1.17
+"Chips, Pretzels & Snacks",c,15,0.88
+"Chips, Pretzels & Snacks",d,38,1.67
+"Chips, Pretzels & Snacks",e,23,1.76
+Chocolate,d,27,6.29
+Chocolate,e,120,4.69
+Confectionery Products,e,5,2.94
+Cooked & Prepared,d,6,2.18
+Cookies & Biscuits,c,7,1.76
+Cookies & Biscuits,d,31,2.33
+Cookies & Biscuits,e,83,2.66
+Crackers & Biscotti,c,6,1.93
+Crackers & Biscotti,d,13,3.49
+Crackers & Biscotti,e,18,2.12
+"Croissants, Sweet Rolls, Muffins & Other Pastries",e,14,1.04
+Desserts/Dessert Sauces/Toppings,c,9,0.97
+Dips & Salsa,a,13,1.41
+Dips & Salsa,b,6,1.28
+Dips & Salsa,c,25,1.54
+Dips & Salsa,d,10,2.45
+Dips & Salsa,e,5,1.55
+Dough Based Products / Meals,b,5,1.28
+Dough Based Products / Meals,c,8,1.22
+Dough Based Products / Meals,d,5,4.21
+Eggs & Egg Substitutes,a,16,1.04
+"Entrees, Sides & Small Meals",b,5,1.32
+"Entrees, Sides & Small Meals",c,13,1.24
+"Entrees, Sides & Small Meals",d,8,2.39
+Fish & Seafood,d,5,4.51
+Flours & Corn Meal,a,16,0.56
+Flours & Corn Meal,c,5,1.1
+"French Fries, Potatoes & Onion Rings",c,15,0.82
+Frozen Appetizers & Hors D'oeuvres,a,7,2.24
+Frozen Appetizers & Hors D'oeuvres,b,6,1.95
+Frozen Appetizers & Hors D'oeuvres,c,30,1.83
+Frozen Appetizers & Hors D'oeuvres,d,26,1.78
+"Frozen Breakfast Sandwiches, Biscuits & Meals",b,5,2.06
+"Frozen Breakfast Sandwiches, Biscuits & Meals",d,8,1.76
+Frozen Dinners & Entrees,a,19,2.1
+Frozen Dinners & Entrees,b,28,1.87
+Frozen Dinners & Entrees,c,96,1.41
+Frozen Dinners & Entrees,d,18,1.54
+Frozen Fish & Seafood,b,5,3.88
+Frozen Fish & Seafood,c,9,1.85
+Frozen Fruit & Fruit Juice Concentrates,a,34,1.08
+"Frozen Pancakes, Waffles, French Toast & Crepes",c,5,1.91
+Frozen Prepared Sides,c,7,1.08
+Frozen Vegetables,a,15,0.64
+Fruit - Prepared/Processed,d,6,1.1
+Grains/Flour,a,7,0.42
+Herbs & Spices,a,5,149.86
+Herbs/Spices/Extracts,c,5,0.55
+Honey,d,10,1.89
+Honey,e,11,2.33
+Ice Cream & Frozen Yogurt,c,5,2.22
+Ice Cream & Frozen Yogurt,d,14,5.23
+Ice Cream & Frozen Yogurt,e,6,1.85
+"Jam, Jelly & Fruit Spreads",a,9,2.05
+"Jam, Jelly & Fruit Spreads",c,17,2.21
+"Jam, Jelly & Fruit Spreads",d,43,2.12
+"Ketchup, Mustard, BBQ & Cheese Sauce",c,7,1.44
+"Ketchup, Mustard, BBQ & Cheese Sauce",d,36,0.98
+"Ketchup, Mustard, BBQ & Cheese Sauce",e,39,1.41
+Meat/Poultry/Other Animals - Prepared/Processed,d,5,2.51
+Mexican Dinner Mixes,a,7,0.7
+Mexican Dinner Mixes,d,5,1.03
+Milk/Milk Substitutes,a,38,0.94
+Milk/Milk Substitutes,b,26,0.99
+Milk/Milk Substitutes,c,48,1.0
+Milk/Milk Substitutes,d,64,2.38
+Milk/Milk Substitutes,e,60,2.76
+Non Alcoholic Beverages  Ready to Drink,c,5,0.58
+Nut & Seed Butters,a,31,2.86
+Nut & Seed Butters,b,8,2.07
+Nut & Seed Butters,c,49,1.06
+Nut & Seed Butters,d,7,3.52
+Nut & Seed Butters,e,11,1.94
+Nuts/Seeds - Prepared/Processed,a,5,1.76
+Nuts/Seeds - Prepared/Processed,c,17,0.88
+Nuts/Seeds - Prepared/Processed,d,6,1.66
+"Oriental, Mexican & Ethnic Sauces",c,13,1.76
+"Oriental, Mexican & Ethnic Sauces",d,14,1.89
+"Oriental, Mexican & Ethnic Sauces",e,30,1.53
+Other Deli,c,5,1.45
+Other Deli,d,5,2.43
+Other Drinks,c,6,0.66
+Other Grains & Seeds,a,11,1.54
+Other Meats,a,11,0.83
+Other Meats,c,8,2.9
+Other Meats,d,9,2.82
+Other Snacks,b,6,1.65
+Other Snacks,c,5,3.76
+Other Snacks,d,12,3.43
+Other Snacks,e,38,7.05
+Other Soups,a,6,0.87
+Other Soups,c,7,1.32
+Other Soups,d,5,1.62
+Other Soups,e,10,2.26
+Pasta Dinners,d,10,2.31
+Pasta Dinners,e,6,1.02
+Pasta by Shape & Type,a,63,0.55
+Pasta by Shape & Type,d,9,1.23
+Pasta/Noodles,c,7,0.61
+"Pepperoni, Salami & Cold Cuts",c,5,2.35
+"Pepperoni, Salami & Cold Cuts",d,34,1.96
+"Pepperoni, Salami & Cold Cuts",e,16,2.42
+"Pickles, Olives, Peppers & Relishes",a,6,2.4
+"Pickles, Olives, Peppers & Relishes",c,14,2.88
+"Pickles, Olives, Peppers & Relishes",d,8,3.33
+"Pickles, Olives, Peppers & Relishes",e,8,2.63
+Pizza,c,13,1.8
+Pizza,d,25,1.63
+"Popcorn, Peanuts, Seeds & Related Snacks",a,13,2.2
+"Popcorn, Peanuts, Seeds & Related Snacks",b,8,2.36
+"Popcorn, Peanuts, Seeds & Related Snacks",c,22,1.98
+"Popcorn, Peanuts, Seeds & Related Snacks",d,19,2.64
+"Popcorn, Peanuts, Seeds & Related Snacks",e,10,2.08
+"Poultry, Chicken & Turkey",a,7,0.88
+Pre-Packaged Fruit & Vegetables,a,27,1.17
+Pre-Packaged Fruit & Vegetables,b,11,1.35
+Pre-Packaged Fruit & Vegetables,c,6,1.25
+Prepared Pasta & Pizza Sauces,a,29,0.81
+Prepared Pasta & Pizza Sauces,b,12,1.0
+Prepared Pasta & Pizza Sauces,c,34,1.1
+Prepared Pasta & Pizza Sauces,d,6,1.37
+Prepared Pasta & Pizza Sauces,e,7,2.52
+Prepared Soups,b,26,0.86
+Prepared Soups,c,61,0.9
+Processed Cereal Products,c,22,1.54
+Processed Cereal Products,d,41,1.76
+Processed Cereal Products,e,13,2.27
+Puddings & Custards,c,5,0.7
+Ready-Made Combination Meals,b,6,1.68
+Ready-Made Combination Meals,c,14,0.97
+Rice,b,25,0.83
+Salad Dressing & Mayonnaise,c,5,16.63
+Salad Dressing & Mayonnaise,d,17,15.12
+Salad Dressing & Mayonnaise,e,19,16.1
+Sandwiches/Filled Rolls/Wraps,d,6,2.2
+Sauces/Spreads/Dips/Condiments,c,16,0.81
+Sauces/Spreads/Dips/Condiments,d,13,0.88
+"Sausages, Hotdogs & Brats",d,26,1.76
+"Sausages, Hotdogs & Brats",e,31,1.76
+Savoury Bakery Products,c,16,1.27
+Savoury Bakery Products,d,5,1.43
+"Seasoning Mixes, Salts, Marinades & Tenderizers",a,13,0.88
+"Seasoning Mixes, Salts, Marinades & Tenderizers",c,10,0.92
+"Seasoning Mixes, Salts, Marinades & Tenderizers",d,7,2.07
+"Seasoning Mixes, Salts, Marinades & Tenderizers",e,42,2.94
+"Snack, Energy & Granola Bars",c,9,3.83
+"Snack, Energy & Granola Bars",d,36,3.81
+"Snack, Energy & Granola Bars",e,10,3.25
+Snacks,d,13,2.43
+Snacks,e,34,2.49
+Soda,c,6,0.66
+Soda,e,8,0.55
+Sport Drinks,c,8,0.24
+Sweet Bakery Products,d,8,0.8
+Sweet Bakery Products,e,6,1.68
+Sweet Spreads,d,10,0.7
+Tea Bags,b,6,9.66
+Tomatoes,a,27,0.61
+Vegetable & Cooking Oils,b,6,5.97
+Vegetable & Cooking Oils,e,6,94.57
+Vegetable Based Products / Meals,a,18,0.93
+Vegetable Based Products / Meals,c,11,1.23
+Vegetable and Lentil Mixes,a,11,0.44
+Vegetables - Prepared/Processed,a,28,0.92
+Vegetables - Prepared/Processed,b,9,0.77
+Vegetables - Prepared/Processed,c,18,1.4
+Wholesome Snacks,c,12,2.57
+Wholesome Snacks,d,6,2.05
+Yogurt,a,12,0.67
+Yogurt,b,7,0.67
+Yogurt,c,6,1.16
+Yogurt/Yogurt Substitutes,a,19,0.77
+Yogurt/Yogurt Substitutes,c,17,0.86
