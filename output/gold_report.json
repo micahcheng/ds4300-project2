@@ -1,0 +1,19 @@
+{
+  "unmatched": {
+    "usd_priced_barcodes_not_in_fdc": 14840,
+    "fdc_barcodes_without_usd_price": 428046,
+    "off_barcodes_not_in_fdc": 609133,
+    "fdc_barcodes_not_in_off": 74837
+  },
+  "in_all_three_with_package_g": 6206,
+  "dropped_implausible": 133,
+  "package_check": {
+    "mismatch": 770,
+    "unknown": 1649,
+    "match": 3654
+  },
+  "in_all_three": 5303,
+  "bunker_foods": 1227,
+  "price_vs_nutriscore": 4264,
+  "cheapest_per_nutrient": 7
+}

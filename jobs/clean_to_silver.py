@@ -32,6 +32,13 @@ def norm_barcode(col):
     digits = F.regexp_replace(F.trim(col), r"[^0-9]", "")
     return F.when((F.length(digits) == 0) | (F.length(digits) > 14), None).otherwise(F.lpad(digits, 14, "0"))
 
+def package_grams(col):
+    """Package size in grams from FoodData Central's free-text package_weight ("11.5 oz/326 g", "5 LB")."""
+    s = F.lower(col)
+    num = lambda pattern: F.regexp_extract(s, pattern, 1).cast("double")   # no match -> "" -> null
+    return F.coalesce(num(r"(\d+(?:\.\d+)?)\s*kg\b") * 1000, num(r"(\d+(?:\.\d+)?)\s*g\b"),
+                      num(r"(\d+(?:\.\d+)?)\s*oz\b") * 28.3495, num(r"(\d+(?:\.\d+)?)\s*lbs?\b") * 453.592)
+
 # ---------- FoodData Central ----------
 bf, food = read_csv("fdc", "fdc_branded_food"), read_csv("fdc", "fdc_food")
 products = (bf.join(food.select("fdc_id", "description", "publication_date"), "fdc_id", "left")
@@ -43,6 +50,8 @@ products = (bf.join(food.select("fdc_id", "description", "publication_date"), "f
             F.trim("branded_food_category").alias("category"),
             F.col("serving_size").cast("double").alias("serving_size"),
             F.lower(F.trim("serving_size_unit")).alias("serving_size_unit"),
+            F.trim("package_weight").alias("package_weight"),
+            package_grams(F.col("package_weight")).alias("package_g_fdc"),
             F.to_date("available_date").alias("available_date"),
             F.to_date("publication_date").alias("publication_date")))
 report["fdc_products"] = {"rows_read": products.count()}

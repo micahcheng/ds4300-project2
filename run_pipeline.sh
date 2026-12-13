@@ -10,4 +10,6 @@ SPARK="spark-submit --driver-memory 4g"      # Spark runs in local mode; 4 GB gi
 python /home/iceberg/bootstrap/load.py         # Step 2: source systems + baseline counts
 # Steps 3-7 get added here as you go
 python /home/iceberg/jobs/extract_to_raw.py
+$SPARK /home/iceberg/jobs/clean_to_silver.py
+$SPARK /home/iceberg/jobs/build_gold.py
 echo "[pipeline] done"
