@@ -12,4 +12,5 @@ python /home/iceberg/bootstrap/load.py         # Step 2: source systems + baseli
 python /home/iceberg/jobs/extract_to_raw.py
 $SPARK /home/iceberg/jobs/clean_to_silver.py
 $SPARK /home/iceberg/jobs/build_gold.py
+$SPARK /home/iceberg/jobs/validate.py
 echo "[pipeline] done"

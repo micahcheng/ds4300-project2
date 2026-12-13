@@ -1,0 +1,125 @@
+{
+  "raw_rows": {
+    "fdc/fdc_branded_food.csv.gz": 2010212,
+    "fdc/fdc_food.csv.gz": 2010212,
+    "fdc/fdc_food_nutrient.csv.gz": 26201321,
+    "fdc/fdc_nutrient.csv.gz": 477,
+    "open_prices/open_prices.csv.gz": 356853,
+    "off/products.jsonl.gz": 1015438
+  },
+  "silver": {
+    "fdc_products": {
+      "rows_read": 2010212,
+      "null_barcode_dropped": 8,
+      "older_versions_removed": 1566921,
+      "rows_written": 443283
+    },
+    "fdc_food_nutrient": {
+      "rows_written": 26201321
+    },
+    "fdc_nutrient_ref": {
+      "rows_written": 477
+    },
+    "off_products": {
+      "rows_read": 1015438,
+      "null_barcode_dropped": 37854,
+      "duplicates_removed": 5,
+      "rows_written": 977579
+    },
+    "off_categories": {
+      "rows_written": 1674639
+    },
+    "off_countries": {
+      "rows_written": 1030522
+    },
+    "prices": {
+      "rows_read": 356853,
+      "flagged_duplicates_removed": 9901,
+      "duplicates_removed": 11221,
+      "rows_written": 335731
+    }
+  },
+  "gold": {
+    "unmatched": {
+      "usd_priced_barcodes_not_in_fdc": 14840,
+      "fdc_barcodes_without_usd_price": 428046,
+      "off_barcodes_not_in_fdc": 609133,
+      "fdc_barcodes_not_in_off": 74837
+    },
+    "in_all_three_with_package_g": 6206,
+    "dropped_implausible": 133,
+    "package_check": {
+      "mismatch": 770,
+      "unknown": 1649,
+      "match": 3654
+    },
+    "in_all_three": 5303,
+    "bunker_foods": 1227,
+    "price_vs_nutriscore": 4264,
+    "cheapest_per_nutrient": 7
+  },
+  "key_checks": [
+    {
+      "table": "silver.fdc_products",
+      "key": "barcode",
+      "rows": 443283,
+      "null_keys": 0,
+      "distinct_keys": 443283,
+      "pass": true
+    },
+    {
+      "table": "silver.off_products",
+      "key": "barcode",
+      "rows": 977579,
+      "null_keys": 0,
+      "distinct_keys": 977579,
+      "pass": true
+    },
+    {
+      "table": "silver.prices",
+      "key": "price_id",
+      "rows": 335731,
+      "null_keys": 0,
+      "distinct_keys": 335731,
+      "pass": true
+    },
+    {
+      "table": "silver.prices",
+      "key": "barcode",
+      "rows": 335731,
+      "null_keys": 8693,
+      "distinct_keys": 154835,
+      "pass": true
+    },
+    {
+      "table": "gold.bunker_foods",
+      "key": "barcode",
+      "rows": 1227,
+      "null_keys": 0,
+      "distinct_keys": 1227,
+      "pass": true
+    },
+    {
+      "table": "gold.price_vs_nutriscore",
+      "key": "barcode",
+      "rows": 4264,
+      "null_keys": 0,
+      "distinct_keys": 4264,
+      "pass": true
+    },
+    {
+      "table": "gold.cheapest_per_nutrient",
+      "key": "nutrient",
+      "rows": 7,
+      "null_keys": 0,
+      "distinct_keys": 7,
+      "pass": true
+    }
+  ],
+  "trace_barcodes": [
+    "00033400601768",
+    "00030000410004",
+    "00851093004440"
+  ],
+  "all_checks_pass": true
+}
