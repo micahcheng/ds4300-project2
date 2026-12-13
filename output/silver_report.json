@@ -1,0 +1,32 @@
+{
+  "fdc_products": {
+    "rows_read": 2010212,
+    "null_barcode_dropped": 8,
+    "older_versions_removed": 1566921,
+    "rows_written": 443283
+  },
+  "fdc_food_nutrient": {
+    "rows_written": 26201321
+  },
+  "fdc_nutrient_ref": {
+    "rows_written": 477
+  },
+  "off_products": {
+    "rows_read": 1015438,
+    "null_barcode_dropped": 37854,
+    "duplicates_removed": 5,
+    "rows_written": 977579
+  },
+  "off_categories": {
+    "rows_written": 1674639
+  },
+  "off_countries": {
+    "rows_written": 1030522
+  },
+  "prices": {
+    "rows_read": 356853,
+    "flagged_duplicates_removed": 9901,
+    "duplicates_removed": 11221,
+    "rows_written": 335731
+  }
+}
