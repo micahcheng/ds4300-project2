@@ -3,8 +3,8 @@
     "dataset": "fdc",
     "source_system": "Amazon RDS for PostgreSQL (food-db)",
     "date_loaded": "2026-12-13",
-    "extract_started_at": "2026-12-13T03:51:07.521508Z",
-    "extract_finished_at": "2026-12-13T03:53:35.780599Z",
+    "extract_started_at": "2026-12-13T07:07:08.012705Z",
+    "extract_finished_at": "2026-12-13T07:09:41.204209Z",
     "files": [
       {
         "file": "fdc_branded_food.csv.gz",
@@ -22,7 +22,7 @@
         "file": "fdc_food_nutrient.csv.gz",
         "rows": 26201321,
         "source_rows": 26201321,
-        "bytes": 184192646
+        "bytes": 184191921
       },
       {
         "file": "fdc_nutrient.csv.gz",
@@ -37,8 +37,8 @@
     "dataset": "open_prices",
     "source_system": "Amazon RDS for PostgreSQL (food-db)",
     "date_loaded": "2026-12-13",
-    "extract_started_at": "2026-12-13T03:53:35.781801Z",
-    "extract_finished_at": "2026-12-13T03:53:45.549213Z",
+    "extract_started_at": "2026-12-13T07:09:41.205255Z",
+    "extract_finished_at": "2026-12-13T07:09:51.531464Z",
     "files": [
       {
         "file": "open_prices.csv.gz",
@@ -53,14 +53,14 @@
     "dataset": "off",
     "source_system": "MongoDB (food.products)",
     "date_loaded": "2026-12-13",
-    "extract_started_at": "2026-12-13T03:53:45.595612Z",
-    "extract_finished_at": "2026-12-13T03:54:11.998006Z",
+    "extract_started_at": "2026-12-13T07:09:51.544094Z",
+    "extract_finished_at": "2026-12-13T07:10:21.828286Z",
     "files": [
       {
         "file": "products.jsonl.gz",
         "rows": 1015438,
         "source_rows": 1015438,
-        "bytes": 80985588
+        "bytes": 80986289
       }
     ],
     "total_rows": 1015438

@@ -14,3 +14,4 @@ __pycache__/
 notebooks/Fontenot*.ipynb
 data/
 .DS_Store
+.ipynb_checkpoints/

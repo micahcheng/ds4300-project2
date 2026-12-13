@@ -16,6 +16,10 @@ SHELF_STABLE = ["en:canned-foods", "en:salty-snacks", "en:pastas", "en:seeds", "
                 "en:peanut-butters", "en:dried-fruits", "en:canned-fishes", "en:nut-butters",
                 "en:cereal-bars", "en:flours", "en:crackers"]   # chosen in Part C (Dec 11)
 NOT_SHELF_STABLE = ["en:frozen-foods"]   # drops frozen items that also carry a tag above (frozen pasta, etc.)
+# Realistic upper limits per 100 g for the daily-value table; label values above these are almost
+# always unit errors (e.g. potassium listed as 117,500 mg per 100 g of soup)
+NUTRIENT_MAX = {"kcal": 900, "protein_g": 100, "fiber_g": 80, "calcium_mg": 2000, "iron_mg": 100,
+                "potassium_mg": 4000, "vitamin_d_mcg": 50}
 # FDA Daily Values (2,000-calorie diet), per day
 DAILY_VALUES = {"kcal": 2000, "protein_g": 50, "fiber_g": 28, "calcium_mg": 1300, "iron_mg": 18,
                 "potassium_mg": 4700, "vitamin_d_mcg": 20}
@@ -93,10 +97,11 @@ save(base.where(F.col("nutriscore_grade").isNotNull())
 # Extra: cheapest product to reach 100% of each daily value, and how many grams it takes
 rows = []
 for nutrient, dv in DAILY_VALUES.items():
-    rows.append(base.where(F.col("package_verified") & (F.col(nutrient) > 0))
+    rows.append(base.where(F.col("package_verified") & (F.col(nutrient) > 0)
+                           & (F.col(nutrient) <= NUTRIENT_MAX[nutrient]))
         .withColumn("grams_needed", F.lit(dv) / F.col(nutrient) * 100)
         .withColumn("cost_usd", F.col("grams_needed") * F.col("price_per_100g_usd") / 100)
-        .where(F.col("grams_needed") <= 3000)   # needing over 3 kg a day isn't a realistic option
+        .where(F.col("grams_needed").between(20, 3000))   # under 20 g a day means a seasoning or a data error
         .select(F.lit(nutrient).alias("nutrient"), F.lit(dv).cast("double").alias("daily_value"),
                 "barcode", "product_name", "grams_needed", "cost_usd"))
 all_rows = rows[0]
