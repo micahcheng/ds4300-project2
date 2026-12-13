@@ -49,12 +49,12 @@
     "in_all_three_with_package_g": 6206,
     "dropped_implausible": 133,
     "package_check": {
-      "mismatch": 770,
+      "mismatch": 771,
       "unknown": 1649,
-      "match": 3654
+      "match": 3653
     },
-    "in_all_three": 5303,
-    "bunker_foods": 1227,
+    "in_all_three": 5302,
+    "bunker_foods": 1226,
     "price_vs_nutriscore": 4264,
     "cheapest_per_nutrient": 7
   },
@@ -94,9 +94,9 @@
     {
       "table": "gold.bunker_foods",
       "key": "barcode",
-      "rows": 1227,
+      "rows": 1226,
       "null_keys": 0,
-      "distinct_keys": 1227,
+      "distinct_keys": 1226,
       "pass": true
     },
     {
@@ -119,7 +119,7 @@
   "trace_barcodes": [
     "00033400601768",
     "00030000410004",
-    "00851093004440"
+    "00078742077840"
   ],
   "all_checks_pass": true
 }

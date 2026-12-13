@@ -36,8 +36,9 @@ def package_grams(col):
     """Package size in grams from FoodData Central's free-text package_weight ("11.5 oz/326 g", "5 LB")."""
     s = F.lower(col)
     num = lambda pattern: F.regexp_extract(s, pattern, 1).cast("double")   # no match -> "" -> null
-    return F.coalesce(num(r"(\d+(?:\.\d+)?)\s*kg\b") * 1000, num(r"(\d+(?:\.\d+)?)\s*g\b"),
-                      num(r"(\d+(?:\.\d+)?)\s*oz\b") * 28.3495, num(r"(\d+(?:\.\d+)?)\s*lbs?\b") * 453.592)
+    n = r"(\d*\.?\d+)"   # also matches numbers written without a leading zero, like ".81"
+    return F.coalesce(num(n + r"\s*kg\b") * 1000, num(n + r"\s*g\b"),
+                      num(n + r"\s*oz\b") * 28.3495, num(n + r"\s*lbs?\b") * 453.592)
 
 # ---------- FoodData Central ----------
 bf, food = read_csv("fdc", "fdc_branded_food"), read_csv("fdc", "fdc_food")
