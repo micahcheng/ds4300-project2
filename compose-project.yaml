@@ -1,0 +1,43 @@
+# Your additions to the class stack. Start everything with:
+#   docker compose -f docker-compose.yaml -f compose-project.yaml up -d --build
+services:
+  mongo:
+    image: mongo:7
+    networks:
+      lakehouse_net:
+    ports:
+      - 27018:27017   # 27018 on your Mac, so it can't clash with the Mongo lecture's container
+    environment:
+      - MONGO_INITDB_ROOT_USERNAME=foodadmin
+      - MONGO_INITDB_ROOT_PASSWORD=foodpassword
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping')"]
+      interval: 5s
+      retries: 30
+
+  # One-shot container: runs run_pipeline.sh, then exits.
+  pipeline:
+    container_name: pipeline
+    build: spark/
+    networks:
+      lakehouse_net:
+    depends_on:
+      floci:
+        condition: service_healthy
+      mongo:
+        condition: service_healthy
+    environment:
+      - AWS_ACCESS_KEY_ID=000000000000
+      - AWS_SECRET_ACCESS_KEY=test
+      - AWS_REGION=us-east-1
+      - AWS_DEFAULT_REGION=us-east-1
+      - AWS_ENDPOINT_URL=http://floci:4566
+      - AWS_PAGER=
+      - MONGO_URI=mongodb://foodadmin:foodpassword@mongo:27017
+    volumes:
+      - ./data:/data
+      - ./output:/output
+      - ./bootstrap:/home/iceberg/bootstrap
+      - ./jobs:/home/iceberg/jobs
+      - ./run_pipeline.sh:/home/iceberg/run_pipeline.sh
+    command: ["bash", "/home/iceberg/run_pipeline.sh"]
